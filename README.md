@@ -43,7 +43,7 @@ The logic is ported from [adamburgess/tarkov-time](https://github.com/adamburges
 
 Double-click `build.bat`. It uses the `csc.exe` compiler that ships with Windows (.NET Framework 4), so nothing needs to be installed.
 
-Releases are built by GitHub Actions (`.github/workflows/build.yml`): every push builds the exe as an artifact, and pushing a tag like `v1.0.0` publishes a release.
+Releases are built by GitHub Actions (`.github/workflows/build.yml`): every push builds the exe as an artifact, and pushing a tag like `v1.0.0` (or running the workflow manually with a version) publishes a release.
 
 ## Code signing
 
